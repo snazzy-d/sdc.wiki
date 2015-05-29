@@ -9,7 +9,6 @@ There are tasks that would provide value without requiring significant involveme
 * [Add support for main(string[] args)](https://github.com/deadalnix/SDC/issues/82)
 * [Add support for -L and -l option to add path to the linker call](https://github.com/deadalnix/SDC/issues/84)
 * [SDC does not handle cases when variable are defined with the same names as parameters](https://github.com/deadalnix/SDC/issues/106)
-* [Implement support for return;](https://github.com/deadalnix/SDC/issues/117)
 * [VRP does not handle various cases the proper way](https://github.com/deadalnix/SDC/issues/118)
 * [Implement anonymous structs/unions](https://github.com/deadalnix/SDC/issues/119)
 * [Fix error when importing multiple time the same module](https://github.com/deadalnix/SDC/issues/129)
