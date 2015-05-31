@@ -1,4 +1,4 @@
-# What to contribute to SDC ? Here some task that would have an important impact.
+# Want to contribute to SDC ? Here some task that would have an important impact.
 
 ## Simple bug fixes
 
