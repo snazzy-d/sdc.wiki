@@ -30,7 +30,6 @@ Theses tasks require more involvement, but are mostly additive. As such, they wo
 
 These change require refactoring or non trivial decisions. These are probably not the best choice as a first task, and require more work, but are by far the most rewarding and highest value for the project.
 
-* [Improve Location](https://github.com/deadalnix/SDC/issues/125)
 * [Add C headers to libsdrt](https://github.com/deadalnix/SDC/issues/98)
 * [Implement sdunit](https://github.com/deadalnix/SDC/issues/126)
 * [Implement sdrepl](https://github.com/deadalnix/SDC/issues/127)
