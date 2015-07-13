@@ -36,5 +36,4 @@ These change require refactoring or non trivial decisions. These are probably no
 * [Make the AST immutable](https://github.com/deadalnix/SDC/issues/128)
 * [Implement Map (Associative Arrays)](https://github.com/deadalnix/SDC/issues/132)
 * [Consistent error handling](https://github.com/deadalnix/SDC/issues/134)
-* [Array CTFE](https://github.com/deadalnix/SDC/issues/135)
 * [Destructor and postblit](https://github.com/deadalnix/SDC/issues/136)
